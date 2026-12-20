@@ -16,7 +16,7 @@ from pathlib import Path
 
 PROJECT = "RoboticArmMain"
 MAX_FILE_BYTES = 3 * 1024 * 1024        # biggest legit file today: the CMSIS device header, ~1.5 MB
-BIG_FILE_OK = {"docs/Group_C-06_Microcontroller-Final-Report.pdf"}   # final report, committed on purpose
+BIG_FILE_OK = {"docs/final-report.pdf"}   # final report, committed on purpose
 
 # files that must never be committed (build output, per-user IDE state, local overrides)
 FORBIDDEN = [
