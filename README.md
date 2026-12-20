@@ -14,7 +14,7 @@ Voice-controlled 6-DOF arm. Say **"pick, red box, yes"**: a depth camera finds t
 
 <p align="center">
   <a href="https://youtu.be/xyfyx_k8d-4"><b>▶ Demo video</b></a> ·
-  <a href="https://github.com/Potaeeatsthis/2026-micro-con/releases/latest/download/Group_C-06_Microcontroller-Final-Report.pdf"><b>📄 Report</b></a>
+  <a href="docs/Group_C-06_Microcontroller-Final-Report.pdf"><b>📄 Report</b></a>
 </p>
 
 ## Features
