@@ -16,6 +16,7 @@ from pathlib import Path
 
 PROJECT = "RoboticArmMain"
 MAX_FILE_BYTES = 3 * 1024 * 1024        # biggest legit file today: the CMSIS device header, ~1.5 MB
+BIG_FILE_OK = {"docs/Group_C-06_Microcontroller-Final-Report.pdf"}   # final report, committed on purpose
 
 # files that must never be committed (build output, per-user IDE state, local overrides)
 FORBIDDEN = [
@@ -91,7 +92,7 @@ def main():
 
     # 2. no huge files
     big = [f"{f} ({(root / f).stat().st_size // 1024} KB)" for f in files
-           if (root / f).is_file() and (root / f).stat().st_size > MAX_FILE_BYTES]
+           if f not in BIG_FILE_OK and (root / f).is_file() and (root / f).stat().st_size > MAX_FILE_BYTES]
     rule(f"no file over {MAX_FILE_BYTES // (1024 * 1024)} MB", not big, ", ".join(big))
 
     # 3. .cproject: both configurations compile App/ and find its headers
